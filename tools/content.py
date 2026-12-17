@@ -1,0 +1,511 @@
+# -*- coding: utf-8 -*-
+"""All content for Jaydeepsinh Chavda's portfolio. Edit this file, then run build_site.py."""
+
+SITE = "https://jaydeep.antideploy.app"
+NAME = "Jaydeepsinh Chavda"
+FULL_NAME = "Jaydeepsinh Prakashsinh Chavda"
+EMAIL = "chavdajaydeep128@gmail.com"
+PHONE_DISPLAY = "+91 70465 35767"
+PHONE_TEL = "+917046535767"
+WHATSAPP = "https://wa.me/917046535767"
+LINKEDIN = "https://www.linkedin.com/in/chavda-jaydeepsinh/"
+OLD_PORTFOLIO = "https://www.jaydeep.online/"
+RESUME = "/assets/docs/Jaydeep_Resume.pdf"
+LOCATION = "Ahmedabad, Gujarat, India"
+ROLE = "Frontend Developer"
+COMPANY = "TechForbs Services Private Limited"
+
+TECH_MARQUEE = ["React", "JavaScript", "Python", "Flask", "Node.js", "Firebase", "Tailwind CSS", "MySQL", "WordPress", "Shopify", "Figma", "Git & GitHub"]
+
+PROJECTS = [
+    {
+        "slug": "medi-payment-reminder",
+        "title": "Medi-Payment Reminder",
+        "kicker": "AI-powered payment reminder software",
+        "badge": "Web app",
+        "category": "web-app",
+        "short": "A web app that helps wholesale medical businesses track pending payments and automate follow-ups on WhatsApp, SMS, and voice calls.",
+        "summary": "Medi-Payment Reminder is a web-based payment reminder system for wholesale medical businesses. It uses integrated transaction data to track pending payments and automates follow-ups through WhatsApp, SMS, and voice calls.",
+        "image": "/assets/img/work/medi-payment-reminder.jpg",
+        "image_alt": "Medi-Payment Reminder login page with a medical distributor banner",
+        "url": "https://medi-payment-reminder.vercel.app/",
+        "url_label": "Visit live project",
+        "role": "Full-stack developer · Personal project",
+        "timeline": "Personal project",
+        "tags": ["Python", "Flask", "React", "Tailwind CSS", "Firebase", "Vercel"],
+        "problem": "Wholesale medical businesses often track pending payments by hand. Follow-ups take time, and it is easy to lose track of who has paid and who needs a reminder.",
+        "built": [
+            "A React and Tailwind CSS interface for managing payment reminders.",
+            "A Python and Flask backend connected to Firebase Firestore and Authentication.",
+            "Automated follow-up flows across WhatsApp, SMS, and voice calls.",
+            "Serverless APIs and real-time notifications.",
+            "Deployment on Vercel and Render.",
+        ],
+        "how": "The app brings pending payment records into one dashboard. From there, a business can see what is due and send automated reminders through several channels. Follow-up becomes a repeatable process instead of a manual task.",
+        "learned": "This project pushed me to connect a Python backend, a React front end, authentication, a cloud database, and messaging channels in one product. I also learned how deployment choices affect real-time features and background work.",
+    },
+    {
+        "slug": "ssems",
+        "title": "SSEMS",
+        "full_title": "Smart Seminar & Event Management System",
+        "kicker": "Seminar and event management platform",
+        "badge": "Platform",
+        "category": "platform",
+        "short": "A progressive web app for seminar registration, seat allocation, QR-based ticketing, and automated email confirmations.",
+        "summary": "SSEMS is a smart seminar and event management platform. It digitises registration, seat allocation, and check-in with QR-based tickets and role-based dashboards.",
+        "image": "/assets/img/work/ssems.jpg",
+        "image_alt": "SSEMS landing page for the Smart Seminar and Event Management System",
+        "url": "https://ssems.qzz.io/",
+        "url_label": "Visit live project",
+        "role": "Full-stack developer · Personal project",
+        "timeline": "Personal project",
+        "tags": ["React", "Tailwind CSS", "Node.js", "Firebase", "QR codes", "Email API"],
+        "problem": "Colleges and event teams often manage seminar registrations, seating, and attendance with spreadsheets and paper lists. That makes confirmations slow and attendance hard to track.",
+        "built": [
+            "A progressive web app for seminar registration and event management.",
+            "Role-based dashboards for admins and participants.",
+            "Automated seat allocation and QR-based ticketing.",
+            "Email confirmations sent through an email API.",
+            "Real-time tracking, secure authentication, and responsive layouts for phones and desktops.",
+        ],
+        "how": "Admins create and manage seminars. Participants register, receive a QR ticket by email, and use it at entry. Dashboards show registrations and attendance as they happen.",
+        "learned": "SSEMS taught me how to design role-based workflows, handle real-time data, and connect email and QR services without making the experience feel heavy.",
+    },
+    {
+        "slug": "visitsafe",
+        "title": "VisitSafe",
+        "kicker": "Smart society visitor management",
+        "badge": "Platform",
+        "category": "platform",
+        "short": "A full-stack visitor management system for residential societies, with resident approvals, live tracking, and role-based dashboards.",
+        "summary": "VisitSafe digitises visitor entry for residential societies. Security guards log visitors, residents approve requests, and admins monitor the whole process from one dashboard.",
+        "image": "/assets/img/work/visitsafe.jpg",
+        "image_alt": "VisitSafe sign-in page with a blue panel describing visitor management",
+        "url": "https://visitsafe.qzz.io/",
+        "url_label": "Visit live project",
+        "role": "Full-stack developer · Personal project",
+        "timeline": "Personal project",
+        "tags": ["Node.js", "React", "Tailwind CSS", "Firebase", "PDF processing", "Vercel"],
+        "problem": "Many residential societies still record visitors in paper registers. Residents cannot approve entries remotely, and security teams have no live view of who is inside.",
+        "built": [
+            "Role-based dashboards for admins, residents, and security guards.",
+            "Digital visitor entry and real-time approval requests.",
+            "Live visitor tracking and notification flows.",
+            "Bulk onboarding of residents with PDF processing.",
+            "Secure authentication with Firebase Auth and real-time data with Firestore.",
+        ],
+        "how": "A guard records a visit. The resident receives a request and approves or declines it. Entry and exit are tracked for the admin, and residents can be added in bulk from a PDF list.",
+        "learned": "VisitSafe helped me understand multi-role products. Each screen has to be simple for the person using it, even when the data behind it is shared by three different roles.",
+    },
+    {
+        "slug": "actionverse",
+        "title": "ActionVerse",
+        "kicker": "Movie and series booking platform",
+        "badge": "Booking",
+        "category": "booking",
+        "short": "A movie and series booking experience with a modern interface, smooth navigation, and a full ticket-booking flow.",
+        "summary": "ActionVerse is a movie and series booking platform built as a personal project. It lets users explore shows, watch trailers, and go through a ticket-booking flow.",
+        "image": "/assets/img/work/actionverse.jpg",
+        "image_alt": "ActionVerse home page with a Spider-Man banner and show listings",
+        "url": "https://actionverse-sand.vercel.app/",
+        "url_label": "Visit live project",
+        "role": "Full-stack developer · Personal project",
+        "timeline": "Personal project",
+        "tags": ["React", "Tailwind CSS", "Node.js", "MySQL"],
+        "problem": "I wanted to build a consumer product with real browsing and booking logic, not just static screens. A movie booking flow needs show details, trailers, and a clear path to booking.",
+        "built": [
+            "A responsive catalogue of movies and series.",
+            "Show pages with trailers and booking actions.",
+            "A ticket-booking flow.",
+            "A React front end with Tailwind CSS and a Node.js backend with MySQL.",
+        ],
+        "how": "Users browse titles, open a show, check details and trailers, and move into the booking flow. The layout is built to work across desktop and mobile.",
+        "learned": "ActionVerse was a lesson in product polish. Small transitions, clear cards, and predictable navigation make a booking flow feel trustworthy.",
+    },
+    {
+        "slug": "portfolio",
+        "title": "Personal Portfolio v1",
+        "kicker": "Portfolio website",
+        "badge": "Portfolio",
+        "category": "portfolio",
+        "short": "My first portfolio website, built to present my work, skills, education, and contact details in one place.",
+        "summary": "My first portfolio website, launched in early 2026. It brought my projects, skills, education, and contact details into one simple site. This new portfolio replaces it.",
+        "image": "/assets/img/work/portfolio-v1.jpg",
+        "image_alt": "Dark home page of Jaydeep's first portfolio website",
+        "url": "https://www.jaydeep.online/",
+        "url_label": "Visit version one",
+        "role": "Designer and developer · Personal project",
+        "timeline": "December 2025 – January 2026",
+        "tags": ["Web design", "Responsive layout", "JavaScript", "Vercel"],
+        "problem": "I needed one link I could share with recruiters and collaborators. My work was spread across separate project URLs, and there was no single place that explained what I do.",
+        "built": [
+            "A single-page overview of my work, skills, and education.",
+            "A project section linked to live demos.",
+            "A contact section for professional enquiries.",
+            "A responsive layout that works on phones and desktops.",
+        ],
+        "how": "Visitors land on a short introduction, browse the projects, read about my background, and use the contact section to get in touch.",
+        "learned": "Building my own site made me think about content structure, not only code. This new version keeps the same idea and improves the design, accessibility, and project detail.",
+    },
+]
+
+SERVICES = [
+    {
+        "slug": "project-planning",
+        "num": "01",
+        "title": "Project Planning & Strategy",
+        "kicker": "Scope · Milestones · Handover",
+        "short": "Turn an idea into a clear scope, a sensible order of work, and milestones everyone understands.",
+        "summary": "A short planning phase keeps a project focused. We define what you need, what can wait, and how we will know the work is done.",
+        "tags": ["Discovery", "Scope", "Milestones", "Documentation"],
+        "why": "Most projects go wrong before the first line of code. A clear plan makes the goal visible, keeps the scope realistic, and gives both sides a simple way to track progress.",
+        "deliverables": [
+            "Discovery conversation about goals and users",
+            "Feature list with must-haves and later ideas",
+            "Page or screen map",
+            "Suggested tools and technical approach",
+            "Milestones and delivery order",
+            "Handover checklist and documentation",
+        ],
+        "tools": ["Figma", "Microsoft Word", "Microsoft Excel", "GitHub"],
+        "steps": [
+            ("Talk through the idea", "We discuss the problem, the people who will use it, and the result you need."),
+            ("Write the scope", "I turn the conversation into a short list of pages, features, and open questions."),
+            ("Agree milestones", "We set a delivery order so you always know what comes next."),
+        ],
+    },
+    {
+        "slug": "ui-ux-design",
+        "num": "02",
+        "title": "UI/UX & Responsive Design",
+        "kicker": "Wireframes · UI layout · Figma handoff",
+        "short": "Clear layouts and responsive screens that make the product easy to understand and use.",
+        "summary": "I organise content, design the key screens, and prepare clean layouts that work on phones, tablets, and desktops.",
+        "tags": ["UI design", "Wireframes", "Responsive", "Figma"],
+        "why": "People decide quickly whether a product feels clear. I keep layouts simple, organise content by importance, and design each screen for the way it will be used on different devices.",
+        "deliverables": [
+            "Page structure and content hierarchy",
+            "Wireframes for key screens",
+            "Clean, responsive UI layouts",
+            "Design-system basics: colour, type, spacing, buttons",
+            "Figma files prepared for development",
+            "Design review against the built page",
+        ],
+        "tools": ["Figma", "HTML5", "CSS3", "Tailwind CSS"],
+        "steps": [
+            ("Understand the content", "We list what each page must say and what the visitor should do next."),
+            ("Design the screens", "I create simple layouts for the main pages and states."),
+            ("Review on real sizes", "We check the design on desktop and mobile before development starts."),
+        ],
+    },
+    {
+        "slug": "frontend-development",
+        "num": "03",
+        "title": "Frontend Development",
+        "kicker": "React · JavaScript · HTML & CSS",
+        "short": "Responsive interfaces built from Figma or an idea, with clean components and smooth interactions.",
+        "summary": "I turn designs into responsive web pages with semantic HTML, modern CSS, and JavaScript or React.",
+        "tags": ["React", "JavaScript", "Tailwind CSS", "HTML5"],
+        "why": "A good interface has to work on every screen, load quickly, and feel clear when someone uses it. I focus on the details that make a page feel finished: spacing, type, states, and responsive behaviour.",
+        "deliverables": [
+            "Responsive pages built with semantic HTML5 and modern CSS3",
+            "React components with a reusable structure",
+            "Figma to pixel-accurate front end",
+            "Mobile, tablet, and desktop layouts",
+            "Accessibility basics: focus states, labels, keyboard use",
+            "Clean handover with notes for your team",
+        ],
+        "tools": ["React", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "Figma", "Git", "GitHub"],
+        "steps": [
+            ("Review the design", "We agree on components, content, and the screens or breakpoints to cover."),
+            ("Build the components", "I write the markup, styles, and interactions, reusing parts where it helps."),
+            ("Check across devices", "I test real content, links, and layouts on mobile and desktop before handover."),
+        ],
+    },
+    {
+        "slug": "full-stack-development",
+        "num": "04",
+        "title": "Full-Stack Web Apps",
+        "kicker": "React · Python/Flask · Node.js · Firebase",
+        "short": "From database to dashboard: web apps with authentication, APIs, and real-time data.",
+        "summary": "I build full-stack features that connect a clean front end to a secure backend and a well-planned database.",
+        "tags": ["React", "Flask", "Node.js", "Firebase", "MySQL"],
+        "why": "Many ideas need more than a landing page. They need accounts, data, approvals, notifications, or a dashboard. I build those pieces together so the product works as one system.",
+        "deliverables": [
+            "Web app architecture and database design",
+            "REST APIs with Flask or Node.js",
+            "Authentication and role-based dashboards",
+            "Firebase or MySQL data models",
+            "Integrations such as email, QR, or messaging",
+            "Deployment to Vercel, Render, or your host",
+        ],
+        "tools": ["React (Vite)", "Tailwind CSS", "Python", "Flask", "Node.js", "Firebase", "MySQL", "MongoDB", "Serverless APIs", "Vercel", "Render"],
+        "steps": [
+            ("Map the data and roles", "We define who uses the app and what each person needs to see or change."),
+            ("Build API and UI", "I connect the front end to the backend and add the main workflows."),
+            ("Test real workflows", "We run through the real tasks a user will do and fix what feels slow or unclear."),
+        ],
+    },
+    {
+        "slug": "wordpress-shopify",
+        "num": "05",
+        "title": "WordPress & Shopify",
+        "kicker": "Pages · Blogs · Content · Updates",
+        "short": "Build, update, and maintain WordPress and Shopify pages so content stays accurate and on brand.",
+        "summary": "I work inside WordPress and Shopify to add pages, publish blogs, update content, and fix layout issues.",
+        "tags": ["WordPress", "Shopify", "Content updates", "QA"],
+        "why": "A live website needs regular changes: new pages, blog posts, product details, banners, and fixes. I make those updates cleanly, following the design and content brief.",
+        "deliverables": [
+            "New website pages and blog posts",
+            "Content updates in WordPress or Shopify",
+            "Layout and styling fixes",
+            "Product and collection updates",
+            "Link, navigation, and redirect checks",
+            "Simple reports for what changed",
+        ],
+        "tools": ["WordPress", "Shopify", "Figma", "Microsoft Excel", "Google Docs"],
+        "steps": [
+            ("Agree the change", "You share the page, content, or issue and the result you expect."),
+            ("Update and review", "I make the change in WordPress or Shopify and compare it with the reference."),
+            ("Check links and content", "I verify text, links, redirects, and mobile layout before I mark it done."),
+        ],
+    },
+    {
+        "slug": "testing-qa",
+        "num": "06",
+        "title": "Website Testing & QA",
+        "kicker": "Visual checks · Functional checks · Bug reports",
+        "short": "Detailed website checks against Figma, live content, PDFs, and real user flows, with clear reports.",
+        "summary": "I compare staging sites with live sites and design references, then document what is wrong and where it happens.",
+        "tags": ["Manual testing", "UI testing", "Link checks", "Bug reporting"],
+        "why": "Small differences in layout, text, or links can cost trust. A structured QA pass catches those issues before your visitors do.",
+        "deliverables": [
+            "Visual comparison against Figma and production",
+            "Content checks against PDF or Word source files",
+            "Navigation, hyperlink, and URL redirect checks",
+            "Functional checks on forms and key user flows",
+            "Bug reports with clear steps and screenshots",
+            "Excel-based QA reports with status",
+        ],
+        "tools": ["Microsoft Excel", "Microsoft Word", "Chrome DevTools", "Figma", "GitHub"],
+        "steps": [
+            ("Define the checklist", "We list the pages, templates, and flows that need to be checked."),
+            ("Test every page and link", "I work through design, content, navigation, forms, and redirects."),
+            ("Report and re-check fixes", "I log issues in a clear sheet and verify each fix once it is deployed."),
+        ],
+    },
+    {
+        "slug": "data-automation",
+        "num": "07",
+        "title": "Data & Automation",
+        "kicker": "Python · SQL · Reports · Workflows",
+        "short": "Organise data, automate repeated tasks, and turn raw records into useful reports.",
+        "summary": "I use Python, SQL, and spreadsheets to clean data, answer questions, and automate rule-based steps.",
+        "tags": ["Python", "SQL", "Excel", "Automation"],
+        "why": "Repeated manual work slows teams down and creates errors. Small, well-tested scripts can save hours and keep records consistent.",
+        "deliverables": [
+            "Data collection, cleaning, and organisation",
+            "SQL queries and database tasks",
+            "Python scripts for repeated workflows",
+            "Reporting-ready Excel sheets",
+            "Data checks and summary views",
+            "Documentation for handover",
+        ],
+        "tools": ["Python", "SQL", "MySQL", "Microsoft Excel", "Google Sheets"],
+        "steps": [
+            ("Understand the data", "We look at where the data comes from and what decision it should support."),
+            ("Clean and process", "I organise, validate, and transform the records."),
+            ("Automate and verify", "I write the script or query, test it on real cases, and document how to run it."),
+        ],
+    },
+    {
+        "slug": "deployment-care",
+        "num": "08",
+        "title": "Deployment & Care",
+        "kicker": "Vercel · Render · Domains · Fixes",
+        "short": "Put your site online, connect the domain, and keep small issues from piling up.",
+        "summary": "I help deploy the project, connect the domain, check the live site, and handle small fixes after launch.",
+        "tags": ["Vercel", "Render", "Domain setup", "Maintenance"],
+        "why": "Launch day is not the end. A site needs a live URL, HTTPS, basic checks, and quick fixes when content or links change. I help put the project online and keep it healthy.",
+        "deliverables": [
+            "Deployment on Vercel, Render, or a static host",
+            "Domain and DNS setup support",
+            "Environment variable checks",
+            "Basic performance and mobile checks",
+            "Content and bug fixes after launch",
+            "Simple handover notes",
+        ],
+        "tools": ["Vercel", "Render", "Git", "GitHub", "Firebase"],
+        "steps": [
+            ("Prepare the build", "We check the production settings, links, and content before launch."),
+            ("Deploy and test", "I publish the site, connect the domain, and test the live pages."),
+            ("Hand over notes", "You get a short record of where the site is hosted and how to make common updates."),
+        ],
+    },
+]
+
+EXPERIENCE = [
+    {
+        "when": "May 2026 – Present",
+        "role": "Frontend Developer",
+        "org": "TechForbs Services Private Limited",
+        "place": "Ahmedabad, Gujarat, India",
+        "bullets": [
+            "Develop and maintain website interfaces by converting Figma prototypes into functional web pages, working with senior developers and project teams.",
+            "Create and update website pages, blogs, and content in WordPress and Shopify based on client and project requirements.",
+            "Compare staging websites with live production sites and Figma references to find design, layout, and implementation differences.",
+            "Review website content against PDF and DOC files, checking text accuracy, navigation, hyperlinks, URL redirects, and internal and external links.",
+            "Prepare Excel-based testing reports that document UI issues, content differences, and functional defects for the development team.",
+        ],
+    },
+    {
+        "when": "May 2025 – Jul 2025",
+        "role": "Junior Software Developer",
+        "org": "VAXA Infotech",
+        "place": "Gota, Ahmedabad",
+        "bullets": [
+            "Assisted with database-related development tasks using SQL and Python to support internal applications and business workflows.",
+            "Collected, organised, cleaned, and processed data to keep records accurate and structured.",
+            "Supported data retrieval, reporting, and analysis so the team could use information effectively.",
+            "Worked with team members to improve data-driven features and build practical database management skills.",
+        ],
+    },
+    {
+        "when": "May 2024 – Jul 2024",
+        "role": "Student Intern",
+        "org": "KN University",
+        "place": "Gota, Ahmedabad",
+        "bullets": [
+            "Supported the university admission team during the summer admission period and helped prospective students complete application forms.",
+            "Guided students and parents through campus tours and introduced university facilities, academic programmes, and learning opportunities.",
+            "Answered admission-related questions and shared relevant information about courses and programmes.",
+            "Recorded daily activities and admission tasks in an internal application and maintained organised records in Excel.",
+        ],
+    },
+]
+
+EDUCATION = [
+    {
+        "when": "2026 – Present",
+        "title": "M.Sc. Information Technology (Distance Learning)",
+        "org": "Dr. Babasaheb Ambedkar Open University (BAOU)",
+        "note": "Currently pursuing",
+        "detail": "Started in 2026 alongside my full-time role at TechForbs.",
+        "current": True,
+    },
+    {
+        "when": "2023 – 2026",
+        "title": "Bachelor of Computer Applications (Cyber Security)",
+        "org": "K N University, Ahmedabad",
+        "note": "Minor in Data Science · Completed 2026",
+        "detail": "Built a foundation in programming, databases, web development, and security through coursework, projects, and internships.",
+        "current": False,
+    },
+    {
+        "when": "2021 – 2023",
+        "title": "Higher Secondary Certificate (HSC), Commerce",
+        "org": "Swami Vivekanand Vidhyalay, Ahmedabad",
+        "note": "2023 · 49.57%",
+        "detail": "Studied accounting, economics, and business studies.",
+        "current": False,
+    },
+    {
+        "when": "2021",
+        "title": "Secondary School Certificate (SSC)",
+        "org": "Swami Vivekanand Vidhyalay, Ahmedabad",
+        "note": "2021 · 73.33%",
+        "detail": "Completed secondary school with a strong foundation across core subjects.",
+        "current": False,
+    },
+]
+
+CERTS = [
+    {
+        "title": "GenAI Powered Data Analytics Job Simulation",
+        "issuer": "Tata · Forage",
+        "date": "September 2025",
+        "url": "https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_68bc3f74e2c4c92d31408e7b_1759072111153_completion_certificate.pdf",
+        "credential": "eqrLB3RoK6xQ7XfDm",
+    },
+    {
+        "title": "Introduction to Generative AI — Completion Badge",
+        "issuer": "Google",
+        "date": "March 2025",
+        "url": "https://www.cloudskillsboost.google/public_profiles/9b995a51-c5f6-4201-9919-34e2d69d433e/badges/14164411?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share",
+        "credential": "14164411",
+    },
+    {
+        "title": "Python 101 for Data Science",
+        "issuer": "Cognitive Class",
+        "date": "February 2025",
+        "url": "https://courses.cognitiveclass.ai/certificates/6666f45bf3784a658685b317f448d3e5",
+        "credential": "6666f45bf3784a658685b317f448d3e5",
+    },
+    {
+        "title": "Python for Data Science",
+        "issuer": "IBM",
+        "date": "February 2025",
+        "url": "https://www.credly.com/badges/54d28557-ba52-4ca7-8a77-3929451ba5a3/linked_in_profile",
+        "credential": "Credly badge",
+    },
+]
+
+SKILLS = [
+    {"title": "Frontend", "items": ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS", "Bootstrap", "Responsive design"]},
+    {"title": "Languages", "items": ["JavaScript", "Python", "SQL"]},
+    {"title": "Backend & data", "items": ["Flask", "Node.js", "Firebase", "MySQL", "MongoDB", "Serverless APIs"]},
+    {"title": "CMS & no-code", "items": ["WordPress", "Shopify"]},
+    {"title": "Testing & QA", "items": ["Manual testing", "UI testing", "Functional testing", "Bug reporting", "Link checks"]},
+    {"title": "Tools", "items": ["Git", "GitHub", "Figma", "Vercel", "Render", "Microsoft Excel", "Microsoft Word"]},
+]
+
+ARTICLES = [
+    {
+        "slug": "figma-to-frontend",
+        "num": "01",
+        "category": "Frontend",
+        "title": "From Figma to frontend: 7 checks I make before I call a page done",
+        "excerpt": "A practical checklist I use to catch spacing, responsive, and content issues before a page goes to review.",
+        "date": "10 December 2026",
+        "read": "5 min read",
+        "related": "medi-payment-reminder",
+    },
+    {
+        "slug": "learning-by-building",
+        "num": "02",
+        "category": "Career",
+        "title": "What four full-stack projects taught me before my first full-time role",
+        "excerpt": "Building Medi-Payment Reminder, SSEMS, VisitSafe, and ActionVerse taught me lessons that no tutorial could.",
+        "date": "28 November 2026",
+        "read": "6 min read",
+        "related": "ssems",
+    },
+]
+
+FAQ_HOME = [
+    ("What kind of work do you do?", "I build responsive websites and web applications. I work on frontend development, full-stack features, WordPress and Shopify updates, and website testing."),
+    ("Are you available for freelance projects or full-time roles?", "I currently work full-time at TechForbs as a Frontend Developer. For freelance work or full-time opportunities, send me a message with the details and I will get back to you."),
+    ("Where are you based?", "I live in Ahmedabad, Gujarat, India. I can work remotely with teams and clients in other cities and time zones."),
+    ("What tools do you use?", "React, JavaScript, HTML5, CSS3, Tailwind CSS, Python, Flask, Node.js, Firebase, MySQL, WordPress, Shopify, Git, GitHub, and Figma."),
+    ("Can I see your resume?", "Yes. You can download my resume as a PDF from this site. The link is in the About page and the footer."),
+]
+
+FAQ_SERVICES = [
+    ("Can I hire you for one service only?", "Yes. Some projects need one clear task, such as a Figma-to-HTML build, a QA report, or a WordPress update. Other projects need the full path from plan to launch. We agree on the scope before work starts."),
+    ("How do you price a project?", "I give a clear quote after we discuss the scope, timeline, and deliverables. Small fixed tasks can be quoted directly. Larger projects are split into milestones."),
+    ("Do you work with existing websites?", "Yes. I can join an existing codebase or CMS, make the changes you need, and follow the project's current structure and review process."),
+    ("How do we communicate?", "Email, phone, or WhatsApp works for most projects. For larger builds, we can plan short check-ins at each milestone so you always know what is next."),
+]
+
+FAQ_CONTACT = [
+    ("How quickly will you reply?", "I check messages regularly and will reply as soon as I can. For urgent messages, WhatsApp or a phone call is fastest."),
+    ("What should I include in my message?", "Tell me what you want to build or fix, your timeline, and the best way to contact you. A link to a reference or document helps."),
+    ("Do you work remotely?", "Yes. I am based in Ahmedabad and can work with teams and clients remotely."),
+    ("Can you maintain an existing website?", "Yes. I can update WordPress or Shopify content, check pages against designs, fix UI issues, and document what changed."),
+]
+
+FAQ_SERVICE = [
+    ("How do we start?", "Send a short message about what you need. I will reply with a few questions, and we can agree on the scope and next step."),
+    ("Can this fit into a bigger project?", "Yes. This service can be a single task or one stage of a larger build. I can work with your existing team and tools."),
+    ("What do you need from me?", "A clear goal, any designs or content you already have, and access to the current site or code when relevant. If something is missing, we can plan it together."),
+]

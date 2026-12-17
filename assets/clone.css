@@ -1,0 +1,4 @@
+/* Small layout-neutral fixes for the cloned design. */
+.fc-item[data-slug^="more-"] { display: none !important; }
+.soon-veil, .soon-center { display: none !important; }
+.nb div.relative:has(> button[aria-label^="Change language"]) { display: none !important; }

@@ -1,0 +1,15 @@
+{
+  "name": "jaydeep-chavda-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website for Jaydeepsinh Chavda, frontend developer.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "python tools/build_clone.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

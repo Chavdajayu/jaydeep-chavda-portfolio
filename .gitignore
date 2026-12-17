@@ -1,0 +1,11 @@
+node_modules/
+data/messages.jsonl
+.env
+.DS_Store
+Thumbs.db
+
+# Local build/debug state (needed to rebuild on this machine only)
+.tmp/
+
+# Freebuff Desktop tracking
+.freebuff/project-id
