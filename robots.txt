@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jaydeep.antideploy.app/sitemap.xml
+Sitemap: https://jaydeep-chavda-portfolio.vercel.app/sitemap.xml
